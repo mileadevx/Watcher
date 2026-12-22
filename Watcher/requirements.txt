@@ -14,7 +14,7 @@ apscheduler==3.11.2
 
 # Parsing and Text Extraction
 feedparser==6.0.12
-docutils==0.22.4
+docutils==0.23.1
 Sphinx==9.1.0
 sphinxawesome-theme==6.0.5
 myst-parser==5.0.0
